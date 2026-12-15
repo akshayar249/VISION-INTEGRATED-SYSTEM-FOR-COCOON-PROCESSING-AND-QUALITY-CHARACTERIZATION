@@ -107,15 +107,7 @@ Sorting response time: < 1 second
 
 ---
 
-## 👩‍💻 Team
 
-**Department of Electronics and Communication Engineering**
-BMS Institute of Technology and Management, Bangalore
-
-* **Akshaya Ramesh** – 1BY23EC009
-* **Ashitha M** – 1BY23EC024
-* **Raman R** – 1BY23EC085
-* **Vibha I S** – 1BY23EC122
 
 ---
 
