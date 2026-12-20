@@ -111,10 +111,4 @@ Sorting response time: < 1 second
 
 ---
 
-## 📜 License
 
-This project is developed for academic and research purposes. Feel free to fork and adapt with proper attribution.
-
----
-
-⭐ If you find this project useful, consider giving the repository a star!
